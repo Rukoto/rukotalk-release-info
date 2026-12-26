@@ -1,10 +1,10 @@
 {
-  "version": "4.0.0",
+  "version": "4.1.0",
   "downloadUrl": "https://rukoto3.booth.pm/",
-  "summary": "独自WS移行(65109)・公開API v1/MCP・NCVモニター刷新・辞書/RVC/STT高速化・Lite分離",
+  "summary": "不具合修正/安定化・標準辞書+155語・ONNX/LLamaSharp 更新",
   "lite": {
-    "version": "4.0.0",
+    "version": "4.1.0",
     "downloadUrl": "https://rukoto3.booth.pm/",
-    "summary": "棒読みちゃん互換特化・軽量版（無償4種＋OS標準音声・NCVモニター・ローカルSTT／字幕・辞書高速化）"
+    "summary": "不具合修正/安定化・標準辞書+155語・ONNX Runtime 更新"
   }
 }
