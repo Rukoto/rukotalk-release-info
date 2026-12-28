@@ -1,10 +1,10 @@
 {
-  "version": "4.1.0",
+  "version": "4.2.0",
   "downloadUrl": "https://rukoto3.booth.pm/",
-  "summary": "不具合修正/安定化・標準辞書+155語・ONNX/LLamaSharp 更新",
+  "summary": "プロファイル切替・OBS対応強化・翻訳機能強化・切り抜き字幕",
   "lite": {
-    "version": "4.1.0",
+    "version": "4.2.0",
     "downloadUrl": "https://rukoto3.booth.pm/",
-    "summary": "不具合修正/安定化・標準辞書+155語・ONNX Runtime 更新"
+    "summary": "プロファイル切替・翻訳機能強化・切り抜き字幕"
   }
 }
