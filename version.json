@@ -1,10 +1,10 @@
 {
-  "version": "4.2.0",
+  "version": "4.5.0",
   "downloadUrl": "https://rukoto3.booth.pm/",
-  "summary": "プロファイル切替・OBS対応強化・翻訳機能強化・切り抜き字幕",
+  "summary": "TTS出力整音・イベント連発制限・トレイ切替・音質強化・多言語ループバック字幕",
   "lite": {
-    "version": "4.2.0",
+    "version": "4.5.0",
     "downloadUrl": "https://rukoto3.booth.pm/",
-    "summary": "プロファイル切替・翻訳機能強化・切り抜き字幕"
+    "summary": "TTS出力整音・イベント連発制限・トレイ切替・音質強化"
   }
 }
